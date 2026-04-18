@@ -1,11 +1,7 @@
 package com.universidad.patrones.biblioteca_api.dto;
 
 import jakarta.validation.constraints.*;
-import lombok.*;
 
-@Data
-@NoArgsConstructor
-@AllArgsConstructor
 public class LibroRequestDTO {
 
     @NotBlank(message = "El título es obligatorio")
@@ -21,4 +17,17 @@ public class LibroRequestDTO {
     private Integer anioPublicacion;
 
     private String categoria;
+
+    public LibroRequestDTO() {}
+
+    public String getTitulo() { return titulo; }
+    public void setTitulo(String titulo) { this.titulo = titulo; }
+    public String getAutor() { return autor; }
+    public void setAutor(String autor) { this.autor = autor; }
+    public String getIsbn() { return isbn; }
+    public void setIsbn(String isbn) { this.isbn = isbn; }
+    public Integer getAnioPublicacion() { return anioPublicacion; }
+    public void setAnioPublicacion(Integer anioPublicacion) { this.anioPublicacion = anioPublicacion; }
+    public String getCategoria() { return categoria; }
+    public void setCategoria(String categoria) { this.categoria = categoria; }
 }
